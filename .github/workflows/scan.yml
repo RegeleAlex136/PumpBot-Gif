@@ -1,4 +1,8 @@
-name: PumpFun Scanner
+- name: Start scanner
+  env:
+    TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    SOLANA_RPC_URL: ${{ secrets.SOLANA_RPC_URL }}
+  run: python scanner.pyname: PumpFun Scanner
 on:
   workflow_dispatch:
   schedule:
